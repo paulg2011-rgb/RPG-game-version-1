@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RPG Game</title>
+</head>
+<body>
+
+  <h1>RPG Character System</h1>
+
+  <!-- CHARACTER CREATION -->
+  <h2>Create Character</h2>
+
+  <input id="nameInput" type="text" placeholder="Enter name">
+
+  <select id="raceSelect">
+    <option value="human">Human</option>
+    <option value="orc">Orc</option>
+    <option value="elf">Elf</option>
+    <option value="dwarf">Dwarf</option>
+  </select>
+
+  <button onclick="createCharacter()">Create Character</button>
+
+  <hr>
+
+  <!-- CHARACTER DISPLAY -->
+  <h2>Character Info</h2>
+
+  <p>Name: <span id="name">-</span></p>
+  <p>Race: <span id="race">-</span></p>
+  <p>Level: <span id="level">1</span></p>
+  <p>XP: <span id="xp">0</span></p>
+  <p>Health: <span id="health">0</span></p>
+  <p>Attack: <span id="attack">0</span></p>
+  <p>Knowledge: <span id="knowledge">0</span></p>
+
+  <hr>
+
+  <!-- ACTIONS -->
+  <button onclick="train()">Train</button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
